@@ -2,3 +2,6 @@ node_modules/
 *.tgz
 .venv/
 __pycache__/
+
+# This repository's own project memory stays local. The seed template in copilot/ is tracked.
+/.github/RepoMemory/
