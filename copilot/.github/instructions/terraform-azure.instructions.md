@@ -456,6 +456,10 @@ Say so rather than implying the checks are complete.
   environment variables required.
 - Use OIDC in the workflow, never a stored client secret.
 - Gate `apply` behind a GitHub environment with required reviewers.
+- Save the plan (`terraform plan -out=tfplan`), have a human review that plan, and apply that
+  exact file (`terraform apply tfplan`). Never re-plan inside the apply step.
+- Put `lifecycle { prevent_destroy = true }` on stateful resources whose loss cannot be
+  recovered: databases, Key Vaults, and storage accounts that hold data.
 - Never run `apply` against production from a workstation.
 - Ensure idempotency: a second `apply` must report no changes.
 

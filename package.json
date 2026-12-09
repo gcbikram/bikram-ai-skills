@@ -1,0 +1,36 @@
+{
+  "name": "bikram-ai-skills",
+  "version": "0.1.0",
+  "description": "Install coding standards, skills, agents, prompts and guard hooks into any repository for Claude Code, GitHub Copilot, Codex, Cursor, and Gemini CLI.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gcbikram/bikram-ai-skills.git"
+  },
+  "bin": {
+    "bikram-ai-skills": "bin/cli.js",
+    "ai-skills": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "agents/",
+    "hooks/",
+    "claude-skills/",
+    "copilot/",
+    "catalog.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "github-copilot",
+    "codex",
+    "agent-skills",
+    "coding-standards"
+  ]
+}

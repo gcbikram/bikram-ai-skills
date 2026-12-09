@@ -96,6 +96,21 @@ mint cloud credentials, and modify code. Review it like production code, not con
   code on your infrastructure and the runner is not ephemeral by default.
 - If self-hosting, use ephemeral/just-in-time runners and runner groups scoped to specific repos.
 
+## GitHub Enterprise
+
+- Never hardcode `github.com` or `api.github.com`. Use `${{ github.server_url }}` and
+  `${{ github.api_url }}` in workflows, and `GH_HOST` for the `gh` CLI. GitHub Enterprise
+  Server and GHE.com (data residency) use other hostnames.
+- Check the enterprise or organization "allowed actions" policy before you add an action. Do
+  not propose an action the policy blocks; propose an allowed one or a local composite action.
+- On GitHub Enterprise Server, actions from github.com work only through GitHub Connect or a
+  copy synced with `actions-sync`. Say which one the instance uses before you add an action.
+- The OIDC issuer can differ from `https://token.actions.githubusercontent.com` (Enterprise
+  Server, or an enterprise with a custom issuer). The Azure federated credential must match the
+  real issuer and subject. Look them up; do not assume.
+- Prefer organization or enterprise rulesets with required workflows over copying the same
+  checks into every repository.
+
 ## Tooling to require in CI
 
 - `actionlint` for YAML/expression correctness and shellcheck of `run:` blocks.

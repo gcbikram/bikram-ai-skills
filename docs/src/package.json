@@ -1,0 +1,20 @@
+{
+  "name": "bikram-ai-skills-docs",
+  "private": true,
+  "description": "Builds docs/agentic-engineering.pptx and the README pictures. Not part of the published package.",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "deck": "node build-deck.js",
+    "check": "python fit_check.py ../agentic-engineering.pptx",
+    "images": "python images.py",
+    "all": "npm run deck && npm run check && npm run images"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}

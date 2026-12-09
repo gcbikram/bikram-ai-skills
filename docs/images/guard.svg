@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="305" viewBox="0 0 880 305" role="img" aria-label="Guard hook in a Claude Code session">
+<title>Guard hook in a Claude Code session</title>
+<rect width="880" height="305" rx="12" fill="#161513"/>
+<path d="M12 0h856a12 12 0 0 1 12 12v22H0V12A12 12 0 0 1 12 0z" fill="#1F1D1A"/>
+<text x="440.0" y="22" fill="#AAA398" font-family="Calibri, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">Guard hook in a Claude Code session</text>
+<g font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve">
+<text x="22" y="58"><tspan fill="#E0664A" font-weight="bold">&gt; </tspan><tspan fill="#EFE9DE">Force push my branch to main</tspan></text>
+<text x="22" y="79"><tspan fill="#EFE9DE"></tspan></text>
+<text x="22" y="100"><tspan fill="#AAA398">● </tspan><tspan fill="#EFE9DE" font-weight="bold">Bash</tspan><tspan fill="#EFE9DE">(git push --force origin main)</tspan></text>
+<text x="22" y="121"><tspan fill="#AAA398">  ⎿ </tspan><tspan fill="#E0664A" font-weight="bold">PreToolUse hook denied this command</tspan></text>
+<text x="22" y="142"><tspan fill="#EFE9DE">    Blocked by bikram-ai-skills guard: Force push rewrites shared</tspan></text>
+<text x="22" y="163"><tspan fill="#EFE9DE">    history. Use --force-with-lease on your own branch, and ask the</tspan></text>
+<text x="22" y="184"><tspan fill="#EFE9DE">    user first.</tspan></text>
+<text x="22" y="205"><tspan fill="#EFE9DE"></tspan></text>
+<text x="22" y="226"><tspan fill="#AAA398">● </tspan><tspan fill="#EFE9DE">The guard hook blocked the force push. I have not tried to get</tspan></text>
+<text x="22" y="247"><tspan fill="#EFE9DE">  around it. If you want it, I can run </tspan></text>
+<text x="22" y="268"><tspan fill="#EFE9DE" font-weight="bold">  git push --force-with-lease origin main</tspan><tspan fill="#EFE9DE"> once you confirm.</tspan></text>
+</g></svg>

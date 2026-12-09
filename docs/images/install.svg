@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="473" viewBox="0 0 880 473" role="img" aria-label="npx bikram-ai-skills install">
+<title>npx bikram-ai-skills install</title>
+<rect width="880" height="473" rx="12" fill="#161513"/>
+<path d="M12 0h856a12 12 0 0 1 12 12v22H0V12A12 12 0 0 1 12 0z" fill="#1F1D1A"/>
+<text x="440.0" y="22" fill="#AAA398" font-family="Calibri, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">npx bikram-ai-skills install</text>
+<g font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve">
+<text x="22" y="58"><tspan fill="#E0664A" font-weight="bold">$ </tspan><tspan fill="#EFE9DE">npx github:gcbikram/bikram-ai-skills install</tspan></text>
+<text x="22" y="79"><tspan fill="#AAA398">Harnesses: </tspan><tspan fill="#EFE9DE">claude, copilot, codex</tspan></text>
+<text x="22" y="100"><tspan fill="#AAA398">Packs: </tspan><tspan fill="#EFE9DE">core, typescript, terraform-azure </tspan><tspan fill="#AAA398">(detected: typescript, terraform-azure)</tspan></text>
+<text x="22" y="121"><tspan fill="#AAA398">Hooks: </tspan><tspan fill="#8FBF8F" font-weight="bold">on</tspan></text>
+<text x="22" y="142"><tspan fill="#EFE9DE" font-weight="bold">Wrote (47)</tspan></text>
+<text x="22" y="163"><tspan fill="#EFE9DE">  .claude/skills/plan-before-build/SKILL.md</tspan></text>
+<text x="22" y="184"><tspan fill="#EFE9DE">  .claude/agents/researcher.md</tspan></text>
+<text x="22" y="205"><tspan fill="#E0664A">  .claude/settings.json</tspan><tspan fill="#AAA398">                    hooks merged into your settings</tspan></text>
+<text x="22" y="226"><tspan fill="#EFE9DE">  .github/instructions/terraform-azure.instructions.md</tspan></text>
+<text x="22" y="247"><tspan fill="#EFE9DE">  .github/prompts/verify.prompt.md</tspan></text>
+<text x="22" y="268"><tspan fill="#E0664A">  .github/hooks/bikram-ai-skills.json</tspan><tspan fill="#AAA398">      Copilot CLI, VS Code, cloud agent</tspan></text>
+<text x="22" y="289"><tspan fill="#E0664A">  .ai-skills/hooks/hook.cjs</tspan></text>
+<text x="22" y="310"><tspan fill="#EFE9DE">  AGENTS.md  CLAUDE.md  .github/copilot-instructions.md</tspan><tspan fill="#AAA398">  managed blocks</tspan></text>
+<text x="22" y="331"><tspan fill="#AAA398">  ...</tspan></text>
+<text x="22" y="352"><tspan fill="#EFE9DE" font-weight="bold">Created project memory</tspan></text>
+<text x="22" y="373"><tspan fill="#EFE9DE">  .github/RepoMemory/PROJECTMEMORY.MD</tspan></text>
+<text x="22" y="394"><tspan fill="#EFE9DE" font-weight="bold">Not supported</tspan></text>
+<text x="22" y="415"><tspan fill="#AAA398">  OpenAI Codex: no agents, prompts, hooks (no matching repo-level surface)</tspan></text>
+<text x="22" y="436"><tspan fill="#EFE9DE">Unchanged: 0</tspan></text>
+</g></svg>

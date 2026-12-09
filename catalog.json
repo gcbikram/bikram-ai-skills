@@ -1,0 +1,65 @@
+{
+  "$comment": "Packs group the content by stack. 'core' is always installed. Other packs are installed when the target repo matches 'detect', or when named with --packs. Skill and rule names refer to folders in claude-skills/ and files in copilot/.github/instructions/.",
+  "packs": {
+    "core": {
+      "description": "Design principles, planning, architecture decisions, verification. Always installed.",
+      "always": true,
+      "skills": ["software-design-standards", "plan-before-build", "architecture-decisions", "verify-before-done"],
+      "rules": []
+    },
+    "typescript": {
+      "description": "TypeScript and Node",
+      "skills": ["typescript-standards"],
+      "rules": ["typescript"],
+      "detect": { "files": ["tsconfig.json", "package.json"], "extensions": [".ts", ".tsx", ".mts", ".cts"] }
+    },
+    "nextjs": {
+      "description": "Next.js App Router",
+      "skills": ["nextjs-standards"],
+      "rules": ["nextjs"],
+      "detect": { "files": ["next.config.js", "next.config.mjs", "next.config.ts"] }
+    },
+    "ui": {
+      "description": "UI design and polish",
+      "skills": ["ui-design-standards"],
+      "rules": ["ui-design"],
+      "detect": { "extensions": [".tsx", ".jsx", ".css", ".scss", ".html", ".razor", ".cshtml", ".vue", ".svelte"] }
+    },
+    "python": {
+      "description": "Python",
+      "skills": ["python-standards"],
+      "rules": ["python"],
+      "detect": { "files": ["pyproject.toml", "requirements.txt", "setup.py"], "extensions": [".py"] }
+    },
+    "powershell": {
+      "description": "PowerShell",
+      "skills": ["powershell-standards"],
+      "rules": ["powershell"],
+      "detect": { "extensions": [".ps1", ".psm1", ".psd1"] }
+    },
+    "dotnet": {
+      "description": "C# and .NET",
+      "skills": ["dotnet-standards"],
+      "rules": ["dotnet"],
+      "detect": { "extensions": [".cs", ".csproj", ".sln", ".slnx", ".fsproj"] }
+    },
+    "rust": {
+      "description": "Rust",
+      "skills": ["rust-standards"],
+      "rules": ["rust"],
+      "detect": { "files": ["Cargo.toml"], "extensions": [".rs"] }
+    },
+    "terraform-azure": {
+      "description": "Terraform on Azure",
+      "skills": ["terraform-azure-standards"],
+      "rules": ["terraform-azure"],
+      "detect": { "extensions": [".tf", ".tfvars"] }
+    },
+    "github-actions": {
+      "description": "GitHub Actions and GitHub Enterprise",
+      "skills": ["github-actions-standards"],
+      "rules": ["github-actions"],
+      "detect": { "paths": [".github/workflows"] }
+    }
+  }
+}

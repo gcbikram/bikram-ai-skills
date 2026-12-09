@@ -87,6 +87,15 @@ deploys. `$GITHUB_OUTPUT` and `$GITHUB_STEP_SUMMARY`; `::set-output` and `::set-
 built-in caching in `setup-*` actions. Split one long job into parallel lint/typecheck/test
 jobs. Keep matrices small — every cell bills. macOS runners bill at a multiplier.
 
+**GitHub Enterprise.** The user works on GitHub Enterprise as well as github.com. Never
+hardcode `github.com` or `api.github.com`: use `github.server_url`, `github.api_url`, and
+`GH_HOST`, because Enterprise Server and GHE.com use other hosts. Check the "allowed actions"
+policy before you suggest an action. On Enterprise Server, github.com actions arrive only
+through GitHub Connect or `actions-sync`. The OIDC issuer may not be
+`token.actions.githubusercontent.com`, and the Azure federated credential must match the real
+issuer and subject. Shared checks belong in organization or enterprise rulesets, not copied
+into every repository.
+
 **Lint the workflows**: `actionlint` (syntax, expressions, shellcheck on `run:`), `zizmor`
 or StepSecurity (security findings), OpenSSF Scorecard (repo posture).
 
